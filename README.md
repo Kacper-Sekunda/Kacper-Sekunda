@@ -1,5 +1,5 @@
 
-<p align="left">Games Programmer</p>
+<h1 align="left">Games Programmer</p>
 <p>Hi I'm a Games Programmer from West Yorkshire. I love making games and learning, I'm always happy to communicate and or collaborate.</p>
 
 <h3 align="left">Connect with me:</h3>
