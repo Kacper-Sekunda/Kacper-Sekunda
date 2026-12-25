@@ -1,6 +1,6 @@
 
-<p align="left">Currently a student at the University of Huddersfield. </p>
-<p>Studying to create fun games :0</p>
+<p align="left">Games Programmer</p>
+<p>Hi I'm a Games Programmer from West Yorkshire. I love making games and learning, I'm always happy to communicate and or collaborate.</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
