@@ -7,10 +7,10 @@
     <th align="center">Languages and Tools</th>
   </tr>
   <tr>
-    <td align="center" valign="middle" width="200">
+    <td align="center" valign="middle" width="300">
       <a href="https://linkedin.com/in/kacper-sekunda-793a212b4" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" height="40"/></a>
     </td>
-    <td align="center" valign="middle" width="200">
+    <td align="center" valign="middle" width="300">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>&nbsp;
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>&nbsp;
       <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" width="40" height="40"/></a>&nbsp;
